@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="gj-title gj-desc">
   <title id="gj-title">AtlasRoX's Ghost Jungle</title>
-  <desc id="gj-desc">74 repository spirits: kairos (229 commits), TribosAI (113 commits), super-fiesta (57 commits), Ghost-Jungle (45 commits), Revenant (43 commits), DarkFlags (30 commits), Drafo (26 commits), Blinkless (23 commits), everything101 (22 commits), Bookstore-JAVA (17 commits). Showing 10 of 74. 849 commits, 0 stars, 9 followers. Canopy rank C Whispering Sprout, top 59%.</desc>
+  <desc id="gj-desc">74 repository spirits: kairos (229 commits), TribosAI (113 commits), super-fiesta (57 commits), Ghost-Jungle (46 commits), Revenant (43 commits), DarkFlags (30 commits), Drafo (26 commits), Blinkless (23 commits), everything101 (22 commits), Bookstore-JAVA (17 commits). Showing 10 of 74. 850 commits, 0 stars, 9 followers. Canopy rank C Whispering Sprout, top 59%.</desc>
   <defs>
     <clipPath id="frame"><rect width="880" height="400" rx="18" /></clipPath>
 
@@ -841,7 +841,7 @@
   </defs>
   <a href="https://github.com/AtlasRoX/Ghost-Jungle" target="_blank" rel="noopener noreferrer">
   <g class="ghost" id="ghost-3" data-index="3" data-x="343.5" data-y="294.9" data-scale="0.948" data-tier="2" transform="translate(343.5, 294.9)"><animateMotion path="M 0 0 C -85.7 -6.9 -350 -119.6 -279.2 -133.9 C -208.3 -148.3 407 -84.2 425.1 -85.9 C 443.2 -87.7 -139.2 -143.4 -170.9 -144.4 C -202.5 -145.5 206.5 -116.4 234.9 -92.4 C 263.4 -68.3 85.7 6.9 0 0" keyPoints="0;0.145;0.145;0.449;0.449;0.707;0.885;1;1" keyTimes="0;0.135;0.152;0.435;0.456;0.696;0.861;0.968;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0 0 1 1" begin="-0s" dur="88.6s" repeatCount="indefinite" />
-    <title>Ghost-Jungle · Forest Specter · 45 commits</title>
+    <title>Ghost-Jungle · Forest Specter · 46 commits</title>
    <g class="g-fade" opacity="1"><animate attributeName="opacity" values="1;0.702;0.702;0.809;0.809;0.678;0.794;1;1" keyTimes="0;0.135;0.152;0.435;0.456;0.696;0.861;0.968;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0 0 1 1" begin="-0s" dur="88.6s" repeatCount="indefinite" />
     <g class="g-act">
      <g class="g-scale" transform="scale(0.948)"><animateTransform attributeName="transform" type="scale" values="0.948;0.765;0.765;0.831;0.831;0.751;0.822;0.948;0.948" keyTimes="0;0.135;0.152;0.435;0.456;0.696;0.861;0.968;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0 0 1 1" begin="-0s" dur="88.6s" repeatCount="indefinite" />
@@ -880,7 +880,7 @@
     </g>
     <g class="caption" data-gap="38" transform="translate(0, 50)"><animateTransform attributeName="transform" type="translate" values="0 50;0 43.1;0 43.1;0 45.6;0 45.6;0 42.5;0 45.2;0 50;0 50" keyTimes="0;0.135;0.152;0.435;0.456;0.696;0.861;0.968;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0 0 1 1" begin="-0s" dur="88.6s" repeatCount="indefinite" />
       <text x="0" y="0" text-anchor="middle" class="t-name">Ghost-Jungle</text>
-      <text x="0" y="13" text-anchor="middle" class="t-meta" fill="#6ee7b7">SPECTER · 45</text>
+      <text x="0" y="13" text-anchor="middle" class="t-meta" fill="#6ee7b7">SPECTER · 46</text>
     </g>
    </g>
   </g>
@@ -1211,7 +1211,7 @@
       <text x="552.6" y="56" text-anchor="end" class="t-stat">0</text>
       <line x1="566.6" y1="28" x2="566.6" y2="57" stroke="#e0f2fe" stroke-opacity="0.14" />
       <text x="491.2" y="36" text-anchor="end" class="t-label">COMMITS</text>
-      <text x="491.2" y="56" text-anchor="end" class="t-stat">849</text>
+      <text x="491.2" y="56" text-anchor="end" class="t-stat">850</text>
       <line x1="505.2" y1="28" x2="505.2" y2="57" stroke="#e0f2fe" stroke-opacity="0.14" />
       <text x="415.8" y="36" text-anchor="end" class="t-label">SPIRITS</text>
       <text x="415.8" y="56" text-anchor="end" class="t-stat">74</text>
