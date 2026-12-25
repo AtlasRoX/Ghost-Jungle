@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="gj-title gj-desc">
   <title id="gj-title">AtlasRoX's Ghost Jungle</title>
-  <desc id="gj-desc">73 repository spirits: kairos (229 commits), super-fiesta (57 commits), Ghost-Jungle (49 commits), Revenant (43 commits), DarkFlags (30 commits), Drafo (26 commits), Blinkless (23 commits), everything101 (22 commits), Bookstore-JAVA (17 commits), ovijaan (13 commits). Showing 10 of 73. 740 commits, 0 stars, 9 followers. Canopy rank C Whispering Sprout, top 60%.</desc>
+  <desc id="gj-desc">73 repository spirits: kairos (229 commits), super-fiesta (57 commits), Ghost-Jungle (50 commits), Revenant (43 commits), DarkFlags (30 commits), Drafo (26 commits), Blinkless (23 commits), everything101 (22 commits), Bookstore-JAVA (17 commits), ovijaan (13 commits). Showing 10 of 73. 741 commits, 0 stars, 9 followers. Canopy rank C Whispering Sprout, top 60%.</desc>
   <defs>
     <clipPath id="frame"><rect width="880" height="400" rx="18" /></clipPath>
 
@@ -422,7 +422,7 @@
       <stop offset="100%" stop-color="#f1e05a" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="aura-g2">
-      <stop offset="0%" stop-color="#f1e05a" stop-opacity="0.30" />
+      <stop offset="0%" stop-color="#f1e05a" stop-opacity="0.35" />
       <stop offset="100%" stop-color="#f1e05a" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="hood-g2" x1="0.2" y1="0" x2="0.8" y2="1">
@@ -433,52 +433,58 @@
       <stop offset="0%" stop-color="#fbf6ce" />
       <stop offset="100%" stop-color="#f1e05a" />
     </linearGradient>
-    <path id="body-g2" d="M -17 0 C -17 -14.5 -10.2 -25 0 -25 C 10.2 -25 17 -14.5 17 0 C 16.4 11.3 15.8 20 13.2 25 Q 9 29.8 4.9 22.3 Q 0.7 31.9 -3.4 24.1 Q -7.6 28.4 -11.8 24 Q -15.9 28.6 -20.1 25 C -19.9 20 -17.6 11.3 -17 0 Z"><animate attributeName="d" dur="3s" begin="-2.7s" repeatCount="indefinite" calcMode="spline"
-      keyTimes="0;0.25;0.5;0.75;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" values="M -17 0 C -17 -14.5 -10.2 -25 0 -25 C 10.2 -25 17 -14.5 17 0 C 16.4 11.3 15.8 20 13.2 25 Q 9 29.8 4.9 22.3 Q 0.7 31.9 -3.4 24.1 Q -7.6 28.4 -11.8 24 Q -15.9 28.6 -20.1 25 C -19.9 20 -17.6 11.3 -17 0 Z;M -17 0 C -17 -14.5 -10.2 -25 0 -25 C 10.2 -25 17 -14.5 17 0 C 17.7 11.3 18.8 20 17.3 25 Q 13.1 32 8.9 23.8 Q 4.8 29.1 0.6 24.3 Q -3.6 28 -7.7 22.5 Q -11.9 31.7 -16.1 25 C -16.9 20 -16.3 11.3 -17 0 Z;M -17 0 C -17 -14.5 -10.2 -25 0 -25 C 10.2 -25 17 -14.5 17 0 C 17.6 11.3 19.9 20 20.1 25 Q 15.9 29.8 11.8 24.5 Q 7.6 27.7 3.4 22.7 Q -0.7 31.2 -4.9 22.8 Q -9 31 -13.2 25 C -15.8 20 -16.4 11.3 -17 0 Z;M -17 0 C -17 -14.5 -10.2 -25 0 -25 C 10.2 -25 17 -14.5 17 0 C 16.3 11.3 16.9 20 16.1 25 Q 11.9 27.6 7.7 23 Q 3.6 30.5 -0.6 22.5 Q -4.8 31.6 -8.9 24.3 Q -13.1 27.9 -17.3 25 C -18.8 20 -17.7 11.3 -17 0 Z;M -17 0 C -17 -14.5 -10.2 -25 0 -25 C 10.2 -25 17 -14.5 17 0 C 16.4 11.3 15.8 20 13.2 25 Q 9 29.8 4.9 22.3 Q 0.7 31.9 -3.4 24.1 Q -7.6 28.4 -11.8 24 Q -15.9 28.6 -20.1 25 C -19.9 20 -17.6 11.3 -17 0 Z" /></path>
+    <path id="body-g2" d="M -19 0 C -19 -16.8 -11.4 -29 0 -29 C 11.4 -29 19 -16.8 19 0 C 18.3 14 17.4 24.8 14.2 31 Q 9.5 36.4 4.9 28 Q 0.2 38.8 -4.4 30 Q -9.1 34.9 -13.7 29.9 Q -18.4 35 -23.1 31 C -22.5 24.8 -19.7 14 -19 0 Z"><animate attributeName="d" dur="3.3s" begin="-2.7s" repeatCount="indefinite" calcMode="spline"
+      keyTimes="0;0.25;0.5;0.75;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" values="M -19 0 C -19 -16.8 -11.4 -29 0 -29 C 11.4 -29 19 -16.8 19 0 C 18.3 14 17.4 24.8 14.2 31 Q 9.5 36.4 4.9 28 Q 0.2 38.8 -4.4 30 Q -9.1 34.9 -13.7 29.9 Q -18.4 35 -23.1 31 C -22.5 24.8 -19.7 14 -19 0 Z;M -19 0 C -19 -16.8 -11.4 -29 0 -29 C 11.4 -29 19 -16.8 19 0 C 19.9 14 21.2 24.8 19.4 31 Q 14.7 38.9 10.1 29.6 Q 5.4 35.6 0.8 30.2 Q -3.9 34.4 -8.5 28.1 Q -13.2 38.5 -17.9 31 C -18.7 24.8 -18.1 14 -19 0 Z;M -19 0 C -19 -16.8 -11.4 -29 0 -29 C 11.4 -29 19 -16.8 19 0 C 19.7 14 22.5 24.8 23.1 31 Q 18.4 36.4 13.7 30.4 Q 9.1 34 4.4 28.4 Q -0.2 37.9 -4.9 28.5 Q -9.5 37.8 -14.2 31 C -17.4 24.8 -18.3 14 -19 0 Z;M -19 0 C -19 -16.8 -11.4 -29 0 -29 C 11.4 -29 19 -16.8 19 0 C 18.1 14 18.7 24.8 17.9 31 Q 13.2 33.9 8.5 28.8 Q 3.9 37.2 -0.8 28.2 Q -5.4 38.4 -10.1 30.3 Q -14.7 34.3 -19.4 31 C -21.2 24.8 -19.9 14 -19 0 Z;M -19 0 C -19 -16.8 -11.4 -29 0 -29 C 11.4 -29 19 -16.8 19 0 C 18.3 14 17.4 24.8 14.2 31 Q 9.5 36.4 4.9 28 Q 0.2 38.8 -4.4 30 Q -9.1 34.9 -13.7 29.9 Q -18.4 35 -23.1 31 C -22.5 24.8 -19.7 14 -19 0 Z" /></path>
       <clipPath id="clip-g2"><use href="#body-g2" /></clipPath>
   </defs>
   <a href="https://github.com/AtlasRoX/Ghost-Jungle" target="_blank" rel="noopener noreferrer">
-  <g class="ghost" id="ghost-2" data-index="2" data-x="274.8" data-y="124.4" data-scale="0.716" data-tier="2" transform="translate(274.8, 124.4)"><animateMotion path="M 0 0 C 33.2 2.8 173.7 68.5 228 68.8 C 282.3 69.2 257.2 2.9 325.9 1.8 C 394.7 0.8 708.3 61.9 640.4 62.5 C 572.5 63.1 20.6 7.3 -81.3 5.6 C -183.2 3.8 15.3 52.9 28.8 52 C 42.4 51.1 -33.2 -2.8 0 0" keyPoints="0;0.142;0.142;0.217;0.217;0.42;0.85;0.956;1" keyTimes="0;0.137;0.153;0.225;0.247;0.441;0.856;0.957;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" begin="-0s" dur="84.4s" repeatCount="indefinite" />
-    <title>Ghost-Jungle · Forest Specter · 49 commits</title>
-   <g class="g-fade" opacity="0.62"><animate attributeName="opacity" values="0.62;0.773;0.773;0.624;0.624;0.759;0.632;0.736;0.62" keyTimes="0;0.137;0.153;0.225;0.247;0.441;0.856;0.957;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" begin="-0s" dur="84.4s" repeatCount="indefinite" />
+  <g class="ghost" id="ghost-2" data-index="2" data-x="274.8" data-y="124.4" data-scale="0.716" data-tier="3" transform="translate(274.8, 124.4)"><animateMotion path="M 0 0 C 33.2 2.8 173.7 68.5 228 68.8 C 282.3 69.2 257.2 2.9 325.9 1.8 C 394.7 0.8 708.3 61.9 640.4 62.5 C 572.5 63.1 20.6 7.3 -81.3 5.6 C -183.2 3.8 15.3 52.9 28.8 52 C 42.4 51.1 -33.2 -2.8 0 0" keyPoints="0;0.142;0.142;0.217;0.217;0.42;0.85;0.956;1" keyTimes="0;0.137;0.152;0.225;0.244;0.44;0.856;0.957;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" begin="-0s" dur="91.9s" repeatCount="indefinite" />
+    <title>Ghost-Jungle · Phantom Stalker · 50 commits</title>
+   <g class="g-fade" opacity="0.62"><animate attributeName="opacity" values="0.62;0.773;0.773;0.624;0.624;0.759;0.632;0.736;0.62" keyTimes="0;0.137;0.152;0.225;0.244;0.44;0.856;0.957;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" begin="-0s" dur="91.9s" repeatCount="indefinite" />
     <g class="g-act">
-     <g class="g-scale" transform="scale(0.716)"><animateTransform attributeName="transform" type="scale" values="0.716;0.809;0.809;0.718;0.718;0.801;0.723;0.786;0.716" keyTimes="0;0.137;0.153;0.225;0.247;0.441;0.856;0.957;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" begin="-0s" dur="84.4s" repeatCount="indefinite" />
-      <ellipse cx="0" cy="54" rx="37.4" ry="7" fill="url(#aura-g2)" />
-      <circle class="ecto" cx="-13.6" cy="25" r="1.4" fill="#fbf6ce"
-      style="--dx:-4px;animation-delay:-2.7s;animation-duration:3.2s" /><circle class="ecto" cx="2.7" cy="25" r="2" fill="#fbf6ce"
-      style="--dx:2px;animation-delay:-3.9s;animation-duration:3.9s" /><circle class="ecto" cx="15" cy="25" r="1.4" fill="#fbf6ce"
+     <g class="g-scale" transform="scale(0.716)"><animateTransform attributeName="transform" type="scale" values="0.716;0.809;0.809;0.718;0.718;0.801;0.723;0.786;0.716" keyTimes="0;0.137;0.152;0.225;0.244;0.44;0.856;0.957;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" begin="-0s" dur="91.9s" repeatCount="indefinite" />
+      <ellipse cx="0" cy="54" rx="41.8" ry="7" fill="url(#aura-g2)" />
+      <circle class="ecto" cx="-15.2" cy="31" r="1.4" fill="#fbf6ce"
+      style="--dx:-4px;animation-delay:-2.7s;animation-duration:3.2s" /><circle class="ecto" cx="3" cy="31" r="2" fill="#fbf6ce"
+      style="--dx:2px;animation-delay:-3.9s;animation-duration:3.9s" /><circle class="ecto" cx="16.7" cy="31" r="1.4" fill="#fbf6ce"
       style="--dx:8px;animation-delay:-5.1s;animation-duration:4.6s" />
-      <g class="float" style="animation-duration:4.9s;animation-delay:-2.7s">
-        <g class="tilt" style="animation-duration:7s;animation-delay:-2.7s">
-          <circle cx="0" cy="0" r="51" fill="url(#aura-g2)" />
-          <path d="M -15 -2 C -21.5 -3 -26 -0.2 -28 6 C -27 9 -23 9.2 -21 7 C -20.8 8 -17 10 -15 12 Z" fill="url(#gb-g2)" opacity="0.92"><animate attributeName="d" dur="2.3s" begin="-2.7s" repeatCount="indefinite" calcMode="spline"
-      keyTimes="0;0.25;0.5;0.75;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" values="M -15 -2 C -21.5 -3 -26 -0.2 -28 6 C -27 9 -23 9.2 -21 7 C -20.8 8 -17 10 -15 12 Z;M -15 -2 C -21.5 -1.4 -26 5.9 -28 10 C -27 13 -23 14.6 -21 11 C -20.8 9.2 -17 10 -15 12 Z;M -15 -2 C -21.5 -3 -26 2.2 -28 6 C -27 9 -23 10.8 -21 7 C -20.8 8 -17 10 -15 12 Z;M -15 -2 C -21.5 -4.6 -26 -3.9 -28 2 C -27 5 -23 5.4 -21 3 C -20.8 6.8 -17 10 -15 12 Z;M -15 -2 C -21.5 -3 -26 -0.2 -28 6 C -27 9 -23 9.2 -21 7 C -20.8 8 -17 10 -15 12 Z" /></path><path d="M 15 -2 C 21.5 -2.1 26 2.8 28 8.3 C 27 11.3 23 12 21 9.3 C 20.9 8.7 17 10 15 12 Z" fill="url(#gb-g2)" opacity="0.92"><animate attributeName="d" dur="2.3s" begin="-2.7s" repeatCount="indefinite" calcMode="spline"
-      keyTimes="0;0.25;0.5;0.75;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" values="M 15 -2 C 21.5 -2.1 26 2.8 28 8.3 C 27 11.3 23 12 21 9.3 C 20.9 8.7 17 10 15 12 Z;M 15 -2 C 21.5 -1.7 26 5.7 28 9.3 C 27 12.3 23 14.3 21 10.3 C 20.9 9 17 10 15 12 Z;M 15 -2 C 21.5 -3.9 26 -0.8 28 3.7 C 27 6.7 23 8 21 4.7 C 20.9 7.3 17 10 15 12 Z;M 15 -2 C 21.5 -4.3 26 -3.7 28 2.7 C 27 5.7 23 5.7 21 3.7 C 20.9 7 17 10 15 12 Z;M 15 -2 C 21.5 -2.1 26 2.8 28 8.3 C 27 11.3 23 12 21 9.3 C 20.9 8.7 17 10 15 12 Z" /></path>
+      <g class="float" style="animation-duration:5.3s;animation-delay:-2.7s">
+        <g class="tilt" style="animation-duration:7.6s;animation-delay:-2.7s">
+          <circle cx="0" cy="0" r="57" fill="url(#aura-g2)" />
+          <path d="M -17 0 C -23 -1 -27 5.8 -29 12 C -28 15 -24 15.2 -22 13 C -22.4 10 -19 12 -17 14 Z" fill="url(#gb-g2)" opacity="0.85"><animate attributeName="d" dur="2.6s" begin="-2.7s" repeatCount="indefinite" calcMode="spline"
+      keyTimes="0;0.25;0.5;0.75;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" values="M -17 0 C -23 -1 -27 5.8 -29 12 C -28 15 -24 15.2 -22 13 C -22.4 10 -19 12 -17 14 Z;M -17 0 C -23 0.6 -27 11.9 -29 16 C -28 19 -24 20.6 -22 17 C -22.4 11.2 -19 12 -17 14 Z;M -17 0 C -23 -1 -27 8.2 -29 12 C -28 15 -24 16.8 -22 13 C -22.4 10 -19 12 -17 14 Z;M -17 0 C -23 -2.6 -27 2.1 -29 8 C -28 11 -24 11.4 -22 9 C -22.4 8.8 -19 12 -17 14 Z;M -17 0 C -23 -1 -27 5.8 -29 12 C -28 15 -24 15.2 -22 13 C -22.4 10 -19 12 -17 14 Z" /></path><path d="M 17 0 C 23 0.1 27 9.7 29 14.9 C 28 17.9 24 18.8 22 15.9 C 22.4 10.9 19 12 17 14 Z" fill="url(#gb-g2)" opacity="0.85"><animate attributeName="d" dur="2.6s" begin="-2.7s" repeatCount="indefinite" calcMode="spline"
+      keyTimes="0;0.25;0.5;0.75;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" values="M 17 0 C 23 0.1 27 9.7 29 14.9 C 28 17.9 24 18.8 22 15.9 C 22.4 10.9 19 12 17 14 Z;M 17 0 C 23 0.1 27 11.3 29 14.8 C 28 17.8 24 19.8 22 15.8 C 22.4 10.8 19 12 17 14 Z;M 17 0 C 23 -2.1 27 4.3 29 9.1 C 28 12.1 24 13.2 22 10.1 C 22.4 9.1 19 12 17 14 Z;M 17 0 C 23 -2.1 27 2.7 29 9.2 C 28 12.2 24 12.2 22 10.2 C 22.4 9.2 19 12 17 14 Z;M 17 0 C 23 0.1 27 9.7 29 14.9 C 28 17.9 24 18.8 22 15.9 C 22.4 10.9 19 12 17 14 Z" /></path>
       <use href="#body-g2" fill="url(#gb-g2)" filter="url(#ghost-soft)" />
       <g clip-path="url(#clip-g2)">
-        <ellipse class="soul" cx="0" cy="1.5" rx="15.3" ry="16.2" fill="url(#soul-g2)" />
-        <ellipse cx="-12.7" cy="15" rx="15.3" ry="22.5" fill="url(#shade)" />
+        <ellipse class="soul" cx="0" cy="1.1" rx="17.1" ry="18.1" fill="url(#soul-g2)" />
+        <ellipse cx="-14.2" cy="18.6" rx="17.1" ry="27.9" fill="url(#shade)" />
       </g>
       <use href="#body-g2" fill="none" stroke="url(#rim)" stroke-width="1.1" />
       
+      <path d="M -21.5 4 C -22 -17.4 -10.5 -32 10.5 -36
+               C 9.5 -31 22 -15.9 21.5 4
+               C 10.5 8 -10.5 8 -21.5 4 Z"
+            fill="url(#hood-g2)" />
+      <path d="M 10.5 -36 C 9.5 -31 22 -15.9 21.5 4"
+            fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.9" stroke-linecap="round" />
+      <path d="M -9.9 -4 C -10.6 -15.9 10.6 -15.9 9.9 -4
+               C 5.7 0 -5.7 0 -9.9 -4 Z" fill="#04060c" />
+      <path d="M -9.9 -4 C -10.6 -15.9 10.6 -15.9 9.9 -4"
+            fill="none" stroke="#f1e05a" stroke-opacity="0.35" stroke-width="0.8" />
+      
       <g class="look">
-        <g class="blink">
-          <ellipse cx="-6.2" cy="-8" rx="2.3" ry="3.1" fill="#0a0f1e" />
-          <ellipse cx="6.2" cy="-8" rx="2.3" ry="3.1" fill="#0a0f1e" />
+        <g class="blink" fill="#f1e05a" filter="url(#core-glow)"><path d="M -1.4 -9.9 Q -4.4 -13.6 -7.4 -11.4 Q -4.4 -9.4 -1.4 -9.9 Z" /><path d="M 1.4 -9.9 Q 4.4 -13.6 7.4 -11.4 Q 4.4 -9.4 1.4 -9.9 Z" /></g>
+        <g class="blink" fill="#ffffff" opacity="0.9">
+          <circle cx="-4.4" cy="-11.4" r="0.9" /><circle cx="4.4" cy="-11.4" r="0.9" />
         </g>
-        <circle cx="-5.4" cy="-9.2" r="1" fill="#ffffff" />
-        <circle cx="7" cy="-9.2" r="1" fill="#ffffff" />
-        <circle cx="-6.9" cy="-6.6" r="0.5" fill="#f1e05a" opacity="0.9" />
-        <circle cx="5.5" cy="-6.6" r="0.5" fill="#f1e05a" opacity="0.9" />
       </g>
-      <path d="M -2 -1 Q 0 1 2 -1" fill="none" stroke="#0a0f1e" stroke-width="1" stroke-linecap="round" />
         </g>
       </g>
      </g>
     </g>
-    <g class="caption" data-gap="38" transform="translate(0, 41.2)"><animateTransform attributeName="transform" type="translate" values="0 41.2;0 44.7;0 44.7;0 41.3;0 41.3;0 44.4;0 41.5;0 43.9;0 41.2" keyTimes="0;0.137;0.153;0.225;0.247;0.441;0.856;0.957;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" begin="-0s" dur="84.4s" repeatCount="indefinite" />
+    <g class="caption" data-gap="44" transform="translate(0, 45.5)"><animateTransform attributeName="transform" type="translate" values="0 45.5;0 49.6;0 49.6;0 45.6;0 45.6;0 49.2;0 45.8;0 48.6;0 45.5" keyTimes="0;0.137;0.152;0.225;0.244;0.44;0.856;0.957;1" calcMode="spline" keySplines="0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" begin="-0s" dur="91.9s" repeatCount="indefinite" />
       <text x="0" y="0" text-anchor="middle" class="t-name">Ghost-Jungle</text>
-      <text x="0" y="13" text-anchor="middle" class="t-meta" fill="#6ee7b7">SPECTER · 49</text>
+      <text x="0" y="13" text-anchor="middle" class="t-meta" fill="#c4b5fd">PHANTOM · 50</text>
     </g>
    </g>
   </g>
@@ -1205,7 +1211,7 @@
       <text x="552.6" y="56" text-anchor="end" class="t-stat">0</text>
       <line x1="566.6" y1="28" x2="566.6" y2="57" stroke="#e0f2fe" stroke-opacity="0.14" />
       <text x="491.2" y="36" text-anchor="end" class="t-label">COMMITS</text>
-      <text x="491.2" y="56" text-anchor="end" class="t-stat">740</text>
+      <text x="491.2" y="56" text-anchor="end" class="t-stat">741</text>
       <line x1="505.2" y1="28" x2="505.2" y2="57" stroke="#e0f2fe" stroke-opacity="0.14" />
       <text x="415.8" y="36" text-anchor="end" class="t-label">SPIRITS</text>
       <text x="415.8" y="56" text-anchor="end" class="t-stat">73</text>
